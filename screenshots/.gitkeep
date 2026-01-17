@@ -1,0 +1,12 @@
+# Screenshots Placeholder
+
+This directory will contain app screenshots:
+
+- `add_expense_light.png` - Add expense screen in light mode
+- `add_expense_dark.png` - Add expense screen in dark mode
+- `summary_light.png` - Summary screen in light mode
+- `summary_dark.png` - Summary screen in dark mode
+- `history_light.png` - History screen in light mode
+- `history_dark.png` - History screen in dark mode
+
+Screenshots can be taken after running the app on an emulator or device.
